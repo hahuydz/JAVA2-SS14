@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sdfdsf">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../sdfdsf.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
